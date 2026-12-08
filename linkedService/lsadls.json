@@ -1,0 +1,10 @@
+{
+	"name": "lsadls",
+	"properties": {
+		"annotations": [],
+		"type": "AzureBlobFS",
+		"typeProperties": {
+			"url": "https://stcaresyncproj.dfs.core.windows.net/"
+		}
+	}
+}
