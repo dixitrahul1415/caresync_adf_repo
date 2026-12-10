@@ -19,14 +19,14 @@
 			"location": {
 				"type": "AzureBlobFSLocation",
 				"fileName": {
-					"value": "@dataset().file_name",
+					"value": "@{concat(dataset().file_name,'-',formatDateTime(utcNow(),'dd-MM-yyy'))}",
 					"type": "Expression"
 				},
 				"folderPath": {
 					"value": "@dataset().folder_name",
 					"type": "Expression"
 				},
-				"fileSystem": "Bronze"
+				"fileSystem": "bronze"
 			},
 			"compressionCodec": "snappy"
 		},
