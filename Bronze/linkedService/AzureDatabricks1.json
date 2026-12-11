@@ -1,0 +1,13 @@
+{
+	"name": "AzureDatabricks1",
+	"properties": {
+		"annotations": [],
+		"type": "AzureDatabricks",
+		"typeProperties": {
+			"domain": "https://adb-7405610384978047.7.azuredatabricks.net",
+			"authentication": "MSI",
+			"workspaceResourceId": "/subscriptions/db416b28-30ff-408b-925a-7cc68112cb60/resourceGroups/rgcarssales/providers/Microsoft.Databricks/workspaces/databrick-carsales",
+			"existingClusterId": "1211-205815-5h0hhxgb?o=7405610384978047"
+		}
+	}
+}
