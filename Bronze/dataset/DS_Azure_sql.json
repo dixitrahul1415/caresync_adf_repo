@@ -10,7 +10,7 @@
 		"schema": [],
 		"typeProperties": {
 			"schema": "car_data",
-			"table": ""
+			"table": "SalesData"
 		}
 	}
 }
