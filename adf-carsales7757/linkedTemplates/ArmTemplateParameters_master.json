@@ -1,0 +1,39 @@
+{
+	"$schema": "https://schema.management.azure.com/schemas/2015-01-01/deploymentParameters.json#",
+	"contentVersion": "1.0.0.0",
+	"parameters": {
+		"factoryName": {
+			"value": "adf-carsales7757"
+		},
+		"LS_azureSqldatabase_password": {
+			"value": ""
+		},
+		"LS_datalake_accountKey": {
+			"value": ""
+		},
+		"AzureKeyVault1_properties_typeProperties_baseUrl": {
+			"value": "https://KVcareSync1.vault.azure.net/"
+		},
+		"LS_Git_properties_typeProperties_url": {
+			"value": "https://raw.githubusercontent.com/"
+		},
+		"LS_azureSqldatabase_properties_typeProperties_server": {
+			"value": "caresync-server7757.database.windows.net"
+		},
+		"LS_azureSqldatabase_properties_typeProperties_database": {
+			"value": "free-sql-db-6751476"
+		},
+		"LS_azureSqldatabase_properties_typeProperties_userName": {
+			"value": "caresync"
+		},
+		"LS_datalake_properties_typeProperties_url": {
+			"value": "https://stcarsales.dfs.core.windows.net/"
+		},
+		"containerUri": {
+			"value": ""
+		},
+		"containerSasToken": {
+			"value": ""
+		}
+	}
+}
