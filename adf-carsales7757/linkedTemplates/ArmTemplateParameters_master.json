@@ -29,6 +29,9 @@
 		"LS_datalake_properties_typeProperties_url": {
 			"value": "https://stcarsales.dfs.core.windows.net/"
 		},
+		"AzureDatabricks1_properties_typeProperties_existingClusterId": {
+			"value": "1211-205815-5h0hhxgb"
+		},
 		"containerUri": {
 			"value": ""
 		},
