@@ -10,7 +10,7 @@
 		"typeProperties": {
 			"location": {
 				"type": "HttpServerLocation",
-				"relativeUrl": "anshlambagit/Azure-DE-Project-Resources/blob/main/Raw%20Data/SalesData.csv"
+				"relativeUrl": "/anshlambagit/Azure-DE-Project-Resources/blob/main/Raw%20Data/SalesData.csv"
 			},
 			"columnDelimiter": ",",
 			"escapeChar": "\\",
