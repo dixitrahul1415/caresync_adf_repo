@@ -1,0 +1,22 @@
+{
+	"name": "DS_git_csv",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "LS_git",
+			"type": "LinkedServiceReference"
+		},
+		"annotations": [],
+		"type": "DelimitedText",
+		"typeProperties": {
+			"location": {
+				"type": "HttpServerLocation",
+				"relativeUrl": "anshlambagit/Azure-DE-Project-Resources/blob/main/Raw%20Data/SalesData.csv"
+			},
+			"columnDelimiter": ",",
+			"escapeChar": "\\",
+			"firstRowAsHeader": true,
+			"quoteChar": "\""
+		},
+		"schema": []
+	}
+}
