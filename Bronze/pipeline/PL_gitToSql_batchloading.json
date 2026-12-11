@@ -1,5 +1,5 @@
 {
-	"name": "PL_gitToSql",
+	"name": "PL_gitToSql_batchloading",
 	"properties": {
 		"activities": [
 			{
