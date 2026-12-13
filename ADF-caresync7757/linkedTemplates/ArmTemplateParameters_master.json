@@ -1,0 +1,48 @@
+{
+	"$schema": "https://schema.management.azure.com/schemas/2015-01-01/deploymentParameters.json#",
+	"contentVersion": "1.0.0.0",
+	"parameters": {
+		"factoryName": {
+			"value": "ADF-caresync7757"
+		},
+		"AzureDataLakeStorage1_accountKey": {
+			"value": ""
+		},
+		"LS_AzureDatabricks_accessToken": {
+			"value": ""
+		},
+		"AzureDataLakeStorage1_properties_typeProperties_url": {
+			"value": "https://stcaresync001.dfs.core.windows.net/"
+		},
+		"AzureKeyVault1_properties_typeProperties_baseUrl": {
+			"value": "https://KV-Caresync7757.vault.azure.net/"
+		},
+		"AzureSqlDatabase1_properties_typeProperties_server": {
+			"value": "sanofiaims.database.windows.net"
+		},
+		"AzureSqlDatabase1_properties_typeProperties_database": {
+			"value": "Sanofi_AIMS"
+		},
+		"AzureSqlDatabase1_properties_typeProperties_userName": {
+			"value": "Sanofi"
+		},
+		"LS_Postgress_SQL_properties_typeProperties_server": {
+			"value": "ep-cool-rain-bi843efi-pooler.c-5.ap-southeast-1.aws.neon.tech"
+		},
+		"LS_Postgress_SQL_properties_typeProperties_database": {
+			"value": "neondb"
+		},
+		"LS_Postgress_SQL_properties_typeProperties_username": {
+			"value": "neondb_owner"
+		},
+		"LS_AzureDatabricks_properties_typeProperties_existingClusterId": {
+			"value": "1213-060125-qc89jzq3"
+		},
+		"containerUri": {
+			"value": ""
+		},
+		"containerSasToken": {
+			"value": ""
+		}
+	}
+}
